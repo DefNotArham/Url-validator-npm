@@ -1,0 +1,22 @@
+{
+  "name": "arham-url-validator",
+  "version": "1.0.4",
+  "description": "A simple URL validation package for JavaScript and TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "url",
+    "validator",
+    "typescript",
+    "validation"
+  ],
+  "author": "Arham Kabir",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
